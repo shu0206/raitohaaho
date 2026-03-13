@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ゲーム一覧 - YouTube Plus⁺</title>
+	    <link rel="icon" href="/img/logo/favicon.ico">
+             <link rel="stylesheet" href="/css/empty.css">
+        <link rel="stylesheet" href="/css/pure-min.css">
+        <link rel="stylesheet" href="/css/grids-responsive-min.css">
+        <link rel="stylesheet" href="/css/ionicons.min.css">
+        <link rel="stylesheet" href="/css/default.css">
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css"/>
+        
+        <script src="https://code.jquery.com/jquery-3.5.1.js"></script>
+        <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+  <style>
+    /* ページ全体の設定 */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff; /* 背景を白に */
+      font-family: Arial, sans-serif;
+    }
+
+    /* ヘッダー部分のスタイル */
+    header #setume{
+      text-align: center;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 2.5em; /* 題名を大きめに */
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2em; /* 説明文を見やすく */
+      margin-top: 10px;
+    }
+
+    /* 各項目のコンテナ */
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    /* 各項目のスタイル */
+    .item {
+      display: block;
+      width: 250px;  /* 項目の横幅 */
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+      transition: transform 0.3s;
+      text-decoration: none; /* リンク下線を消去 */
+      color: inherit;
+    }
+
+    /* 画像部分のスタイル */
+    .item img {
+      width: 100%;
+      height: 200px; /* 高さを固定 */
+      object-fit: cover; /* コンテナ内に収めつつ比率を維持 */
+      transition: transform 0.3s;
+    }
+
+    /* テキスト部分のスタイル */
+    .item-content {
+      padding: 15px;
+      text-align: center;
+    }
+    .item-content h3 {
+      margin: 10px 0 5px;
+      font-size: 1.5em;
+    }
+    .item-content p {
+      margin: 0;
+      color: #666;
+      font-size: 0.9em;
+    }
+
+    /* ホバー時のエフェクト */
+    .item:hover {
+      transform: scale(1.05);
+    }
+    .item:hover img {
+      transform: scale(1.1);
+    }
+
+	        #topButton {
+            position: fixed;
+            left: 20px;
+            background-color: #007BFF;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        #topButton:hover {
+            background-color: #0056b3;
+        }
+	    #topButton:active {
+    transform: scale(0.95);
+    background-color: #ff6347;
+}
+  </style>
+	<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6582374172224860"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+<header id="top-bar">
+    <div class="navbar-logo">
+      <a href="/"><img src="/img/logo/th.png" alt="Logo"></a>
+    </div>
+    <!-- モバイル用ハンバーガーアイコン -->
+    <div id="hamburger">&#9776;</div>
+    <!-- ナビゲーション -->
+    <nav id="top-nav">
+      <a href="/chat">Plus⁺ Chat</a>
+      <a href="/others">メニュー</a>
+      <a href="/qanda">ヘルプ</a>
+      <a href="/help">お問い合わせ</a>
+	&emsp;
+    </nav>
+  </header>
+
+  <header id=setume>
+	  
+    <h1>game!</h1>
+    <p>暇なら暇を潰そう‼︎</p>
+  </header>
+  
+  <div class="container">
+    <!-- 項目1 -->
+    <a href="/snow" class="item">
+      <img src="https://tcf.admeen.org/game/17000/16963/400x246/snowball-io.jpg" alt="">
+      <div class="item-content">
+          <h3>snowball.io</h3>
+          <p>雪玉を作って、ぶっ飛ばせ‼︎</p>
+      </div>
+    </a>
+    
+    <!-- 項目2 -->
+    <a href="/drive" class="item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqaoubOJsaXfhZa3gBF94tebpt2-n4WUSXlw&s" alt="">
+      <div class="item-content">
+          <h3>Drive Mad</h3>
+          <p>車を乗りこなせ‼︎</p>
+      </div>
+    </a>
+        <a href="/1v1lol" class="item">
+      <img src="https://via.placeholder.com/250x200" alt="">
+      <div class="item-content">
+          <h3>1v1lol</h3>
+          <p>銃を撃て!!(PCしかできないよ)</p>
+      </div>
+    </a>
+    <a href="/cone" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2F874r5ge2o%2FScreenshot%25202025-07-19%252010.32.57.png?alt=media&token=3f1d3ceb-a0dd-43ca-8d86-ca261a7652d6" alt="">
+      <div class="item-content">
+          <h3>connect four</h3>
+          <p>CP対戦か二人で対戦ができます！</p>
+      </div>
+    </a>
+    <a href="/usa" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2F2d9itzat9%2FScreenshot%25202025-07-19%252010.34.31.png?alt=media&token=4da68108-a61f-494e-bb32-ca4cfe425e32" alt="">
+      <div class="item-content">
+          <h3>卓球</h3>
+          <p>CP対戦か二人で対戦ができます！</p>
+      </div>
+    </a>
+    <!-- 項目3 -->
+    <a href="/paper" class="item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_4tBZhGBhEsQgZ5u0K6SxJJAc2-BcZ30XvcOYEtlw4JU7ugVCOUXvxG07AMEapSFr4Fc&usqp=CAU" alt="">
+      <div class="item-content">
+          <h3>paper.io</h3>
+	          <p>フィールドを塗りつぶして行くゲームです！</p>
+      </div>
+    </a>
+	    <a href="/ose" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2F5djddl6f3%2FScreenshot%25202025-07-19%252010.37.29.png?alt=media&token=636824fb-0004-4f08-92f0-26321bc42778" alt="">
+      <div class="item-content">
+          <h3>オセロ</h3>
+          <p>CP対戦か二人で対戦ができます！</p>
+      </div>
+    </a>
+	  <a href="/ball" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2Fbhmspglbr%2FScreenshot%25202025-07-19%252010.38.43.png?alt=media&token=f085976f-ac8a-468a-bb20-b3d6fd6b3c1b" alt="">
+      <div class="item-content">
+          <h3>ブロック崩し</h3>
+          <p>結構難しいです笑</p>
+      </div>
+    </a>
+	  <a href="/2048" class="item">
+      <img src="https://lh3.googleusercontent.com/proxy/PdS08Hbq_cvLhvlxrBKrRVPd-E0iu6NJ9B_UzQvM_Z5TfIHZc4i-slI52j8iGZosM-QxgcmwkTQlUPwPrpwH2YNWHHEQIuxULPXtCWLTSbtWgfwS" alt="">
+      <div class="item-content">
+          <h3>2048 Game</h3>
+          <p>ブロックを合わせよう！</p>
+      </div>
+    </a>
+	      <a href="/bj" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2F7jiqkopq5%2FScreenshot%25202025-07-19%252010.44.09.png?alt=media&token=6996589d-6133-4ab7-8e87-9c98705901da" alt="">
+      <div class="item-content">
+          <h3>black jack</h3>
+          <p>4人までプレイ可能です！</p>
+      </div>
+    </a>
+	      <a href="/among" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2F9n6ov4i6f%2FScreenshot%25202025-07-19%252011.03.58.png?alt=media&token=c993e728-3e8f-4297-8e66-84a34476b850" alt="">
+      <div class="item-content">
+          <h3>Among US (Scratch版)</h3>
+          <p>Among USのScratch版をプレイできます！</p>
+      </div>
+</a>
+
+	      <a href="/dog" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2F4mvm3bowj%2FScreenshot%25202025-07-19%252020.12.20.png?alt=media&token=8d7d6379-dbf7-47a1-bb22-7a4ddcd9a261" alt="">
+      <div class="item-content">
+          <h3>わんこ大戦争</h3>
+          <p>にゃんこ大戦争の反対です！(Scratch版)</p>
+      </div>
+</a>	
+
+	      <a href="/dash" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2Flhjdqfbfw%2Fsplash.png?alt=media&token=a59bc481-1738-475d-8981-6b8113951a83" alt="">
+      <div class="item-content">
+          <h3>Geometry Dash</h3>
+          <p>Geometry Dashをプレイすることができます！(Scratch版)</p>
+      </div>
+</a>	
+
+	      <a href="/dairan" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2Fbamg0lqms%2F%25E3%2582%25B3%25E3%2582%25B9%25E3%2583%2581%25E3%2583%25A5%25E3%2583%25BC%25E3%2583%25A01.svg?alt=media&token=08d7c802-4712-4040-9b84-67043bbaa3f7" alt="">
+      <div class="item-content">
+          <h3>大乱闘スマッシュブラザーズ</h3>
+          <p>スマブラをプレイすることができます！(Scratch版)</p>
+      </div>
+</a>
+	  
+	      <a href="/denki" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2Fnebejnxra%2Fstart.png?alt=media&token=9bdae018-3fdb-4217-bacd-fa598f6445fc" alt="">
+      <div class="item-content">
+          <h3>電力バランスゲーム　街に電気をとどけよう</h3>
+          <p>街へ届ける電力バランスを調整する体験ができます！</p>
+      </div>
+    </a>
+	      <a href="/interland" class="item">
+      <img src="https://firebasestorage.googleapis.com/v0/b/psan-file.appspot.com/o/data%2Fe8na2hlch%2Finterland.png?alt=media&token=2859878b-5a70-4f47-ac5d-1387ca5702f7" alt="">
+      <div class="item-content">
+          <h3>INTERLAND</h3>
+          <p>安全なオンライン利用の心得を実践的に学べる、 冒険にあふれるオンラインゲームです！</p>
+      </div>
+    </a>
+  </div>
+	
+	<button id="topButton" onclick="history.back(-1)" style="top:80px">< 戻る</button>
+<script src="//accaii.com/yuto110/script.js" async></script><noscript><img src="//accaii.com/yuto110/script?guid=on"></noscript>
+</body>
+</html>
